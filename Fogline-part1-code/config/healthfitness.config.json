@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "HEART_RATE": "Read",
+    "STEPS": "Read",
+    "DISTANCE": "Read",
+    "CALORIES_BURNED": "Read"
+  },
+  "disableBackgroundJobs": true,
+  "disableReadHealthDataHistory": true,
+  "backgroundNotificationTitle": "Fogline",
+  "backgroundNotificationDescription": "Fogline reads your health data.",
+  "privacyPolicyUrl": "https://github.com/YOUR-GITHUB-NAME/fogline/blob/main/PRIVACY.md"
+}

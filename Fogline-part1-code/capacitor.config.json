@@ -1,0 +1,18 @@
+{
+  "appId": "com.fogline.planner",
+  "appName": "Fogline",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "BluetoothLe": {
+      "displayStrings": {
+        "scanning": "Looking for your watch or sensor...",
+        "cancel": "Cancel",
+        "availableDevices": "Nearby devices",
+        "noDeviceFound": "Nothing found"
+      }
+    }
+  }
+}
