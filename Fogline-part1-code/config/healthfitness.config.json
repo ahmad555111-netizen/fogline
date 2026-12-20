@@ -9,5 +9,5 @@
   "disableReadHealthDataHistory": true,
   "backgroundNotificationTitle": "Fogline",
   "backgroundNotificationDescription": "Fogline reads your health data.",
-  "privacyPolicyUrl": "https://github.com/YOUR-GITHUB-NAME/fogline/blob/main/PRIVACY.md"
+  "privacyPolicyUrl": "https://github.com/trackfit/fogline/blob/main/PRIVACY.md"
 }
